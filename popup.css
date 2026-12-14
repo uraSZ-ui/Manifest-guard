@@ -1,0 +1,28 @@
+*{box-sizing:border-box}
+body{width:360px;max-height:620px;overflow:auto;margin:0;padding:17px;background:#101722;color:#eef4fb;font:13px "Segoe UI",Arial,sans-serif}
+header{display:flex;align-items:center;gap:11px;margin-bottom:16px}
+.brand{font-size:17px;font-weight:850;letter-spacing:1px}
+.sub{color:#8193a9;font-size:9px;letter-spacing:1px;margin-top:3px}
+.status{display:flex;gap:11px;align-items:center;padding:12px;border:1px solid #2b4054;background:#192536;border-radius:11px}
+#dot{width:10px;height:10px;flex:none;border-radius:50%;background:#42d994;box-shadow:0 0 10px #42d99488}
+#dot.off{background:#e3ae55;box-shadow:none}
+.status strong{font-size:13px}.status small{display:block;color:#a9b8c9;font-size:10px;margin-top:4px}
+.switchrow{display:flex;align-items:center;justify-content:space-between;padding:15px 1px;font-weight:650}
+.switchrow input{position:absolute;opacity:0}
+.switch{width:38px;height:21px;background:#435267;border-radius:20px;position:relative;cursor:pointer}
+.switch:after{content:"";position:absolute;width:15px;height:15px;left:3px;top:3px;background:white;border-radius:50%;transition:.15s}
+.switchrow input:checked+.switch{background:#1b9d6b}
+.switchrow input:checked+.switch:after{transform:translateX(17px)}
+.field{display:block;color:#8da0b5;font-size:10px;font-weight:800;letter-spacing:.8px;margin-bottom:6px}
+textarea{width:100%;resize:vertical;border:1px solid #33475d;background:#0b111a;color:#eef4fb;border-radius:8px;padding:9px;font:12px "Segoe UI",Arial;outline:none}
+textarea:focus{border-color:#36c98a}
+.hint{color:#8193a9;font-size:10px;margin:6px 0 11px}
+button{width:100%;border:0;border-radius:8px;padding:10px;color:#06150f;background:#43d99a;font-weight:800;cursor:pointer}
+.history-head{display:flex;justify-content:space-between;align-items:center;margin:17px 0 8px;color:#aebdd0;font-size:10px;letter-spacing:.6px}
+#count{font-weight:400;color:#8193a9;letter-spacing:0}
+.history{display:flex;flex-direction:column;gap:6px}
+.entry{padding:9px 10px;border-radius:8px;background:#192536;border:1px solid #293b50;overflow-wrap:anywhere}
+.entry-title{font-size:11px;font-weight:650;line-height:1.35}
+.entry-time{font-size:9px;color:#8da0b5;margin-top:5px}
+.empty{color:#8193a9;text-align:center;padding:14px 8px;background:#151f2d;border-radius:8px;font-size:11px}
+footer{color:#71849a;font-size:9px;line-height:1.4;margin-top:11px;text-align:center}

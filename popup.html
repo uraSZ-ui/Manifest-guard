@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Guard</title><link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <img src="icons/icon48.png" alt="" width="40" height="40">
+  <div><div class="brand">GUARD</div><div class="sub">YOUTUBE TAB PROTECTION</div></div>
+</header>
+<section class="status">
+  <i id="dot"></i><div><strong id="statusTitle">KORUMA AKTİF</strong>
+  <small id="statusDesc">YouTube video sekmeleri kontrol ediliyor.</small></div>
+</section>
+<label class="switchrow">Gerçek zamanlı koruma
+  <input id="enabled" type="checkbox"><span class="switch"></span>
+</label>
+<label class="field" for="keywords">ALGILANACAK KELİMELER</label>
+<textarea id="keywords" rows="2" spellcheck="false">manifest</textarea>
+<p class="hint">Birden fazla kelimeyi virgülle ayır.</p>
+<button id="save">AYARLARI KAYDET</button>
+<div class="history-head"><strong>ALGILAMA GEÇMİŞİ</strong><span id="count">0 kayıt</span></div>
+<div id="history" class="history"><div class="empty">Henüz algılanan şarkı yok.</div></div>
+<footer>Geçmiş bu Chrome profilinde saklanır. En fazla 50 kayıt tutulur.</footer>
+<script src="popup.js"></script>
+</body></html>
